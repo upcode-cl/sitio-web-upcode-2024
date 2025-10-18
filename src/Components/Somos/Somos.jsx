@@ -17,7 +17,7 @@ const Somos = ({ motion }) => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
-        <p>-Somos una empresa joven y dinámica con una visión fresca y enfoque innovador. Nuestras prácticas sólidas y nuestras ideas vanguardistas garantizan un rendimiento excepcional para tu web o aplicación. Nos comprometemos a ser tu socio tecnológico de confianza, acompañándote en cada etapa de la evolución de la industria y brindándote soluciones estratégicas a corto, mediano y largo plazo. </p>
+        <p>Como empresa joven y dinámica, nos distinguimos por nuestra visión fresca y un enfoque audazmente innovador. Fusionamos prácticas sólidas y conocimiento estratégico con ideas vanguardistas para garantizar el máximo rendimiento de su aplicación o plataforma web. Nos comprometemos a ser su socio tecnológico de confianza, brindando soluciones estratégicas a corto, mediano y largo plazo que le permitirán liderar la constante evolución de la industria.</p>
 
       </motion.div>
 
