@@ -8,6 +8,7 @@ import Proyectos from './Components/Proyectos/Proyectos';
 import Slider from './Components/Slider/Slider';
 import Somos from './Components/Somos/Somos';
 import Trabajar from './Components/Trabajar/Trabajar';
+import Servicios from './Components/Servicios/servicios';
 import UP from "./image/up.png";
 import { motion } from "framer-motion"
 import { Link } from 'react-scroll';
@@ -25,6 +26,7 @@ function App() {
       <Somos motion={motion} />
       <Hacemos motion={motion} />
       <Trabajar motion={motion} />
+      <Servicios motion={motion} />
       <Proyectos motion={motion} />
       <Contacto motion={motion} />
       <Footer />

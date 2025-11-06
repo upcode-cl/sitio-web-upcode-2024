@@ -1,0 +1,48 @@
+.fondo{
+    background-image: url('../../image/servicios.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 600px;
+    justify-content: space-between;
+    padding: 80px 80px;
+    font-family: "Fira Sans", sans-serif;
+    
+    
+}
+
+.imagen{
+    width: 60%;
+    height: 100%;
+    
+}   
+
+.servicio{
+    width: 40%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.servicio h2{
+    font-size: 4rem;
+    /* degradado de azul a celeste aplicado al texto */
+    background: linear-gradient(90deg, #0a58ca 25%, #00bfff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    width: 100%;
+    
+}
+.lista-beneficios{
+    display: flex;
+    gap: 40px;
+    text-align: left;
+    margin-top: 20px;
+}
