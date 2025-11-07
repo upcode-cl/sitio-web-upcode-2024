@@ -22,7 +22,7 @@
 
 <div class="app">
   <!-- Navbar estilo Apple -->
-  <nav class="navbar">
+  <nav class="navbar ios-loaded">
     <div class="nav-content">
       <div class="nav-brand">
         <img src={logoImg} alt="UpCode" class="logo" />
@@ -37,7 +37,7 @@
         <button on:click={() => scrollToSection('contacto')}>Contacto</button>
       </div>
       
-      <button class="menu-toggle" on:click={toggleMenu}>
+      <button class="menu-toggle" class:active={isMenuOpen} on:click={toggleMenu}>
         <span></span>
         <span></span>
         <span></span>
@@ -45,96 +45,176 @@
     </div>
   </nav>
   
-  <!-- Hero Section - Diseño Dinámico con elementos flotantes -->
+  <!-- Hero Section - Diseño iOS Spectacular -->
   <section class="hero" id="inicio">
     <div class="hero-container">
-      <div class="hero-content">
-        <div class="hero-text">
-          <h1 class="hero-title">
-            El futuro de tu
-            <span class="highlight">negocio</span>
-            comienza aquí
-          </h1>
-          <p class="hero-subtitle">
-            Transformamos ideas en experiencias digitales extraordinarias. 
-            Desarrollo web de clase mundial con tecnologías de vanguardia.
-          </p>
-          <div class="hero-cta">
-            <button class="cta-primary" on:click={() => scrollToSection('contacto')}>
-              Comenzar proyecto
-            </button>
-            <button class="cta-secondary" on:click={() => scrollToSection('servicios')}>
-              Ver servicios
-            </button>
+      <!-- iOS Hero Content -->
+      <div class="ios-hero-content">
+        <div class="ios-hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+          <span>Desarrollo Premium</span>
+        </div>
+        
+        <h1 class="ios-hero-title">
+          El futuro de tu
+          <span class="ios-gradient-text">negocio</span>
+          comienza aquí
+        </h1>
+        
+        <p class="ios-hero-subtitle">
+          Transformamos ideas en experiencias digitales extraordinarias con la 
+          <strong>precisión de iOS</strong> y la potencia de las tecnologías más avanzadas.
+        </p>
+        
+        <div class="ios-hero-cta">
+          <button class="ios-cta-primary" on:click={() => scrollToSection('contacto')}>
+            <span>Comenzar proyecto</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </button>
+          <button class="ios-cta-secondary" on:click={() => scrollToSection('servicios')}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polygon points="10,8 16,12 10,16 10,8"/>
+            </svg>
+            <span>Ver showcase</span>
+          </button>
+        </div>
+        
+        <!-- iOS Stats Cards -->
+        <div class="ios-stats-grid">
+          <div class="ios-stat-card">
+            <div class="ios-stat-number">50+</div>
+            <div class="ios-stat-label">Proyectos</div>
+          </div>
+          <div class="ios-stat-card">
+            <div class="ios-stat-number">99%</div>
+            <div class="ios-stat-label">Satisfacción</div>
+          </div>
+          <div class="ios-stat-card">
+            <div class="ios-stat-number">24/7</div>
+            <div class="ios-stat-label">Soporte</div>
           </div>
         </div>
       </div>
       
-      <div class="hero-visual">
-        <!-- Dispositivo principal isométrico -->
-        <div class="main-device">
-          <div class="device-screen">
-            <div class="screen-content">
-              <div class="screen-header">
-                <div class="screen-dots">
-                  <span></span><span></span><span></span>
+      <!-- iOS Hero Visual -->
+      <div class="ios-hero-visual">
+        <!-- iPhone Mockup Principal -->
+        <div class="ios-device-mockup">
+          <div class="ios-device-frame">
+            <div class="ios-device-screen">
+              <div class="ios-status-bar">
+                <span>9:41</span>
+                <div class="ios-status-icons">
+                  <div class="ios-signal"></div>
+                  <div class="ios-wifi"></div>
+                  <div class="ios-battery"></div>
                 </div>
               </div>
-              <div class="screen-body">
-                <div class="code-line"></div>
-                <div class="code-line short"></div>
-                <div class="code-line"></div>
-                <div class="ui-element"></div>
+              <div class="ios-app-content">
+                <div class="ios-app-header">
+                  <div class="ios-app-info">
+                    <div class="ios-app-icon"></div>
+                    <div class="ios-app-meta">
+                      <div class="ios-app-title">UpCode Portfolio</div>
+                      <div class="ios-app-subtitle">Desarrollo Premium</div>
+                    </div>
+                  </div>
+                  <div class="ios-app-badge">Pro</div>
+                </div>
+                <div class="ios-app-body">
+                  <div class="ios-card ios-animate-1">
+                    <div class="ios-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="#007AFF">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                        <path d="M2 17L12 22L22 17"/>
+                        <path d="M2 12L12 17L22 12"/>
+                      </svg>
+                    </div>
+                    <div class="ios-card-content">
+                      <div class="ios-card-title">Desarrollo Web</div>
+                      <div class="ios-card-subtitle">React • Next.js • Svelte</div>
+                    </div>
+                  </div>
+                  <div class="ios-card ios-animate-2">
+                    <div class="ios-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="#FF9500">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                      </svg>
+                    </div>
+                    <div class="ios-card-content">
+                      <div class="ios-card-title">Apps Móviles</div>
+                      <div class="ios-card-subtitle">iOS • Android • PWA</div>
+                    </div>
+                  </div>
+                  <div class="ios-card ios-animate-3">
+                    <div class="ios-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="#34C759">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="m9 12 2 2 4-4"/>
+                      </svg>
+                    </div>
+                    <div class="ios-card-content">
+                      <div class="ios-card-title">Entrega Garantizada</div>
+                      <div class="ios-card-subtitle">En tiempo • Calidad premium</div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
+            <div class="ios-device-notch"></div>
+            <div class="ios-device-button"></div>
           </div>
         </div>
         
-        <!-- Elementos flotantes -->
-        <div class="floating-elements">
-          <!-- Tecnologías flotantes -->
-          <div class="float-tech tech-1">
-            <div class="tech-icon">⚛️</div>
+        <!-- Tecnologías Flotantes iOS Style -->
+        <div class="ios-floating-techs">
+          <div class="ios-tech-bubble tech-react">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#61DAFB">
+              <circle cx="12" cy="12" r="2"/>
+              <path d="M12,2C13.1,2 14,2.9 14,4C14,5.1 13.1,6 12,6C10.9,6 10,5.1 10,4C10,2.9 10.9,2 12,2Z"/>
+            </svg>
             <span>React</span>
           </div>
           
-          <div class="float-tech tech-2">
-            <div class="tech-icon">🟢</div>
+          <div class="ios-tech-bubble tech-node">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#68A063">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12,2L22,8.5V15.5L12,22L2,15.5V8.5L12,2Z"/>
+            </svg>
             <span>Node.js</span>
           </div>
           
-          <div class="float-tech tech-3">
-            <div class="tech-icon">🔷</div>
+          <div class="ios-tech-bubble tech-ts">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#3178C6">
+              <rect width="22" height="22" x="1" y="1" rx="3"/>
+              <path d="M7.5,8.5V6.5H16.5V8.5H13V17.5H11V8.5H7.5Z"/>
+            </svg>
             <span>TypeScript</span>
           </div>
           
-          <div class="float-tech tech-4">
-            <div class="tech-icon">☁️</div>
+          <div class="ios-tech-bubble tech-aws">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#FF9900">
+              <path d="M8.5,17L12,20L15.5,17L12,14L8.5,17Z"/>
+              <path d="M4,12L7.5,8.5L11,12L7.5,15.5L4,12Z"/>
+            </svg>
             <span>AWS</span>
           </div>
-          
-          <!-- Formas geométricas flotantes -->
-          <div class="geometric-shape shape-1"></div>
-          <div class="geometric-shape shape-2"></div>
-          <div class="geometric-shape shape-3"></div>
-          
-          <!-- Partículas de código -->
-          <div class="code-particle particle-1">&lt;/&gt;</div>
-          <div class="code-particle particle-2">&#123;&#125;</div>
-          <div class="code-particle particle-3">API</div>
-          
-          <!-- Líneas de conexión -->
-          <div class="connection-line line-1"></div>
-          <div class="connection-line line-2"></div>
         </div>
         
-        <!-- Efecto de fondo con partículas -->
-        <div class="hero-background">
-          <div class="bg-particle"></div>
-          <div class="bg-particle"></div>
-          <div class="bg-particle"></div>
-          <div class="bg-particle"></div>
-          <div class="bg-particle"></div>
+        <!-- iOS Background Effects -->
+        <div class="ios-bg-effects">
+          <div class="ios-orb ios-orb-1"></div>
+          <div class="ios-orb ios-orb-2"></div>
+          <div class="ios-orb ios-orb-3"></div>
+          <div class="ios-mesh-gradient"></div>
         </div>
       </div>
     </div>
@@ -766,84 +846,160 @@
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(0, 0, 0, 0.95);
-    backdrop-filter: blur(20px);
+    height: 70px;
+    background: var(--ios-glass-bg);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border-bottom: 0.5px solid var(--ios-separator);
     z-index: 1000;
-    padding: 1rem 2rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    transition: all 0.3s ease;
-    animation: fadeIn 0.8s ease-out;
+    padding: 0 max(2rem, env(safe-area-inset-left)) 0 max(2rem, env(safe-area-inset-right));
+    animation: iosSlideUp 0.8s var(--ios-spring-timing) forwards;
+    box-shadow: 
+      0 1px 0 0 rgba(255, 255, 255, 0.1) inset,
+      0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    transform: translateY(-100%);
+    transition: all 0.4s var(--ios-spring-timing);
+  }
+
+  .navbar.ios-loaded {
+    transform: translateY(0);
   }
   
   .nav-content {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    height: 100%;
     max-width: 1200px;
     margin: 0 auto;
+    padding: 0 1rem;
   }
   
+  .nav-brand {
+    z-index: 2;
+  }
+
   .logo {
-    height: 40px;
+    height: 36px;
     width: auto;
-    transition: transform 0.3s ease;
+    filter: brightness(1.1);
+    transition: all 0.3s var(--ios-spring-timing);
   }
   
   .logo:hover {
-    transform: scale(1.05);
+    transform: scale(1.08);
+    filter: brightness(1.3);
   }
   
   .nav-menu {
     display: flex;
-    gap: 2rem;
+    gap: 0.5rem;
+    align-items: center;
+    height: 100%;
   }
   
-  .nav-menu a {
-    text-decoration: none;
-    color: rgba(255, 255, 255, 0.9);
-    font-weight: 500;
+  .nav-menu button {
+    background: none;
+    border: none;
+    color: var(--ios-text-primary);
+    font-weight: 590;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
     position: relative;
-    padding: 0.5rem 0;
-    transition: all 0.3s ease;
+    transition: all 0.2s var(--ios-spring-timing);
+    backdrop-filter: blur(0);
+    -webkit-backdrop-filter: blur(0);
   }
   
-  .nav-menu a::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background: var(--upcode-orange);
-    transition: width 0.3s ease;
+  .nav-menu button:hover {
+    background: var(--ios-hover-bg);
+    color: var(--upcode-blue);
+    transform: scale(1.02);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
   }
   
-  .nav-menu a:hover {
-    color: var(--upcode-orange);
-    transform: translateY(-2px);
-  }
-  
-  .nav-menu a:hover::after {
-    width: 100%;
+  .nav-menu button:active {
+    transform: scale(0.98);
+    background: var(--ios-active-bg);
   }
   
   .menu-toggle {
     display: none;
-    background: none;
+    background: var(--ios-hover-bg);
     border: none;
-    font-size: 1.5rem;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
     cursor: pointer;
+    position: relative;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: all 0.2s var(--ios-spring-timing);
+  }
+
+  .menu-toggle:hover {
+    background: var(--ios-active-bg);
+    transform: scale(1.05);
+  }
+
+  .menu-toggle span {
+    position: absolute;
+    width: 18px;
+    height: 2px;
+    background: var(--ios-text-primary);
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 1px;
+    transition: all 0.3s var(--ios-spring-timing);
+  }
+
+  .menu-toggle span:nth-child(1) { top: 10px; }
+  .menu-toggle span:nth-child(2) { top: 17px; }
+  .menu-toggle span:nth-child(3) { top: 24px; }
+
+  .menu-toggle.active span:nth-child(1) {
+    transform: translateX(-50%) rotate(45deg);
+    top: 17px;
+  }
+
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+    transform: translateX(-50%) scale(0);
+  }
+
+  .menu-toggle.active span:nth-child(3) {
+    transform: translateX(-50%) rotate(-45deg);
+    top: 17px;
   }
   
-  /* === HERO SECTION DINÁMICO === */
+  /* === HERO SECTION iOS SPECTACULAR === */
   .hero {
     min-height: 100vh;
-    background: linear-gradient(135deg, var(--dark-bg) 0%, var(--upcode-blue) 30%, var(--upcode-orange) 100%);
+    background: var(--ios-bg-primary);
     display: flex;
     align-items: center;
-    padding-top: 100px;
+    padding: 120px 0 80px;
     position: relative;
     overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(circle at 20% 30%, var(--upcode-blue) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, var(--upcode-orange) 0%, transparent 50%),
+      radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.02) 0%, transparent 70%);
+    animation: iosFloatGentle 20s ease-in-out infinite;
+    z-index: 0;
   }
   
   .hero::before {
@@ -861,7 +1017,7 @@
   .hero-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 4rem;
+    gap: 6rem;
     align-items: center;
     max-width: 1400px;
     margin: 0 auto;
@@ -870,115 +1026,537 @@
     z-index: 2;
   }
   
-  .hero-content {
-    animation: fadeInUp 1s ease-out;
-  }
-  
-  .hero-text {
+  /* === iOS HERO CONTENT === */
+  .ios-hero-content {
     position: relative;
     z-index: 3;
+    animation: iosSlideUp 1.2s var(--ios-spring-timing) backwards;
   }
   
-  .hero-title {
-    font-size: clamp(2.5rem, 5vw, 4rem);
-    color: white;
-    margin-bottom: 1.5rem;
-    line-height: 1.1;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    animation: fadeInUp 1.2s ease-out 0.3s both;
-  }
-  
-  .highlight {
-    color: var(--upcode-orange);
-    font-weight: 700;
-    animation: pulse-glow 2.5s ease-in-out infinite;
-  }
-  
-  .hero-subtitle {
-    font-size: 1.25rem;
-    color: rgba(255, 255, 255, 0.85);
-    margin-bottom: 2.5rem;
-    line-height: 1.6;
-    animation: fadeInUp 1.4s ease-out 0.6s both;
-  }
-  
-  .hero-cta {
-    display: flex;
-    gap: 1rem;
-    animation: fadeInUp 1.6s ease-out 0.8s both;
-  }
-  
-  .cta-primary, .cta-secondary {
-    padding: 1rem 2rem;
-    border-radius: 50px;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    position: relative;
-    overflow: hidden;
-    text-decoration: none;
+  .ios-hero-badge {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
+    gap: 8px;
+    background: var(--ios-card-bg);
+    color: var(--upcode-blue);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 590;
+    margin-bottom: 24px;
+    border: 0.5px solid var(--ios-separator);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    animation: iosBounceIn 0.8s var(--ios-bounce) 0.2s backwards;
+  }
+
+  .ios-hero-badge svg {
+    color: var(--upcode-blue);
   }
   
-  .cta-primary {
-    background: var(--upcode-orange);
-    color: white;
-    border: 2px solid var(--upcode-orange);
-  }
-  
-  .cta-secondary {
-    background: transparent;
-    color: var(--upcode-orange-light);
-    border: 2px solid var(--upcode-orange);
-    position: relative;
-    overflow: hidden;
-    box-shadow: 0 0 0 1px rgba(241, 140, 25, 0.5), 0 2px 12px rgba(241, 140, 25, 0.25);
-    text-shadow: 0 0 10px rgba(245, 168, 67, 0.4);
+  .ios-hero-title {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    color: var(--ios-text-primary);
+    margin-bottom: 24px;
+    line-height: 1.05;
     font-weight: 700;
+    letter-spacing: -0.025em;
+    animation: iosSlideUp 1s var(--ios-spring-timing) 0.3s backwards;
   }
   
-  .cta-primary:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 15px 35px rgba(241, 140, 25, 0.4);
+  .ios-gradient-text {
+    background: linear-gradient(135deg, var(--upcode-blue) 0%, var(--upcode-orange) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    /* animation: iosPulseGlow 3s ease-in-out infinite; */
   }
   
-  .cta-secondary:hover {
+  .ios-hero-subtitle {
+    font-size: 1.125rem;
+    color: var(--ios-text-secondary);
+    margin-bottom: 40px;
+    line-height: 1.6;
+    font-weight: 400;
+    animation: iosSlideUp 1s var(--ios-spring-timing) 0.5s backwards;
+  }
+
+  .ios-hero-subtitle strong {
+    color: var(--upcode-blue);
+    font-weight: 590;
+  }
+  
+  .ios-hero-cta {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 48px;
+    animation: iosSlideUp 1s var(--ios-spring-timing) 0.7s backwards;
+  }
+  
+  .ios-cta-primary {
     background: var(--upcode-blue);
     color: white;
-    border-color: white;
-    transform: translateY(-3px);
-    box-shadow: 0 15px 35px rgba(9, 32, 63, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.8);
+    border: none;
+    padding: 16px 24px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 590;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s var(--ios-spring-timing);
+    box-shadow: var(--ios-shadow-medium);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ios-cta-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .ios-cta-primary:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: var(--ios-shadow-large);
+  }
+
+  .ios-cta-primary:hover::before {
+    opacity: 1;
+  }
+
+  .ios-cta-primary:active {
+    transform: scale(0.98);
+  }
+
+  .ios-cta-secondary {
+    background: var(--ios-card-bg);
+    color: var(--ios-text-primary);
+    border: 0.5px solid var(--ios-separator);
+    padding: 16px 24px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 590;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    transition: all 0.2s var(--ios-spring-timing);
+  }
+
+  .ios-cta-secondary:hover {
+    background: var(--ios-hover-bg);
+    transform: translateY(-2px);
+  }
+
+  .ios-cta-secondary:active {
+    transform: scale(0.98);
+  }
+
+  .ios-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    animation: iosSlideUp 1s var(--ios-spring-timing) 0.9s backwards;
+  }
+
+  .ios-stat-card {
+    background: var(--ios-card-bg);
+    border: 0.5px solid var(--ios-separator);
+    border-radius: 16px;
+    padding: 20px 16px;
+    text-align: center;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    transition: all 0.2s var(--ios-spring-timing);
+  }
+
+  .ios-stat-card:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: var(--ios-shadow-medium);
+  }
+
+  .ios-stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--upcode-blue);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .ios-stat-label {
+    font-size: 13px;
+    color: var(--ios-text-secondary);
+    font-weight: 590;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
   }
   
-  /* === ELEMENTOS VISUALES FLOTANTES === */
-  .hero-visual {
+  /* === iOS HERO VISUAL === */
+  .ios-hero-visual {
     position: relative;
-    height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
+    animation: iosSlideUp 1.2s var(--ios-spring-timing) 0.4s backwards;
   }
   
-  /* Dispositivo principal isométrico */
-  .main-device {
+  .ios-device-mockup {
     position: relative;
-    width: 400px;
-    height: 300px;
-    background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
-    border-radius: 20px;
-    transform: perspective(1000px) rotateX(10deg) rotateY(-15deg);
-    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
-    animation: floatDevice 6s ease-in-out infinite;
-    z-index: 2;
+    z-index: 3;
+    animation: iosFloatGentle 6s ease-in-out infinite;
   }
-  
-  @keyframes floatDevice {
-    0%, 100% { transform: perspective(1000px) rotateX(10deg) rotateY(-15deg) translateY(0px); }
-    50% { transform: perspective(1000px) rotateX(10deg) rotateY(-15deg) translateY(-20px); }
+
+  .ios-device-frame {
+    width: 280px;
+    height: 560px;
+    background: linear-gradient(145deg, #1f1f23, #000000);
+    border-radius: 40px;
+    padding: 8px;
+    box-shadow: 
+      0 0 0 2px rgba(255,255,255,0.1),
+      0 20px 40px rgba(0,0,0,0.3),
+      inset 0 1px 0 rgba(255,255,255,0.2);
+    position: relative;
+  }
+
+  .ios-device-screen {
+    width: 100%;
+    height: 100%;
+    background: var(--ios-bg-primary);
+    border-radius: 32px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .ios-device-notch {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 24px;
+    background: #000000;
+    border-radius: 0 0 16px 16px;
+    z-index: 5;
+  }
+
+  .ios-device-button {
+    position: absolute;
+    right: -2px;
+    top: 120px;
+    width: 4px;
+    height: 60px;
+    background: linear-gradient(145deg, #2f2f32, #1a1a1d);
+    border-radius: 2px;
+  }
+
+  .ios-status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px 4px;
+    font-size: 14px;
+    font-weight: 590;
+    color: var(--ios-text-primary);
+    z-index: 4;
+    position: relative;
+  }
+
+  .ios-status-icons {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+  }
+
+  .ios-signal, .ios-wifi, .ios-battery {
+    width: 16px;
+    height: 10px;
+    background: var(--ios-text-primary);
+    border-radius: 2px;
+  }
+
+  .ios-signal {
+    background: linear-gradient(to right, 
+      var(--ios-text-primary) 25%, 
+      rgba(255,255,255,0.3) 25% 50%, 
+      rgba(255,255,255,0.3) 50% 75%, 
+      rgba(255,255,255,0.3) 75%);
+  }
+
+  .ios-wifi {
+    background: var(--ios-text-primary);
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  }
+
+  .ios-battery {
+    width: 20px;
+    height: 10px;
+    border: 1px solid var(--ios-text-primary);
+    background: linear-gradient(to right, var(--upcode-blue) 70%, transparent 70%);
+    position: relative;
+  }
+
+  .ios-battery::after {
+    content: '';
+    position: absolute;
+    right: -3px;
+    top: 2px;
+    width: 2px;
+    height: 6px;
+    background: var(--ios-text-primary);
+    border-radius: 0 1px 1px 0;
+  }
+
+  .ios-app-content {
+    padding: 20px;
+    height: calc(100% - 40px);
+  }
+
+  .ios-app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+  }
+
+  .ios-app-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .ios-app-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--upcode-blue) 0%, var(--upcode-orange) 100%);
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 
+      0 4px 12px rgba(0, 122, 255, 0.3),
+      0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+
+  .ios-app-icon::after {
+    content: 'UC';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  .ios-app-meta {
+    flex: 1;
+  }
+
+  .ios-app-title {
+    font-size: 17px;
+    font-weight: 590;
+    color: var(--ios-text-primary);
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+
+  .ios-app-subtitle {
+    font-size: 13px;
+    color: var(--ios-text-secondary);
+    opacity: 0.8;
+  }
+
+  .ios-app-badge {
+    background: var(--upcode-blue);
+    color: white;
+    font-size: 11px;
+    font-weight: 590;
+    padding: 4px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .ios-app-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .ios-card {
+    height: 80px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    box-shadow: 
+      0 1px 3px rgba(0, 0, 0, 0.2),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  .ios-card:hover {
+    background: rgba(255, 255, 255, 0.12);
+    transform: translateY(-1px);
+    transition: all 0.2s var(--ios-spring-timing);
+  }
+
+  .ios-animate-1 {
+    animation: iosSlideUp 0.6s var(--ios-spring-timing) 1s backwards;
+  }
+
+  .ios-animate-2 {
+    animation: iosSlideUp 0.6s var(--ios-spring-timing) 1.2s backwards;
+  }
+
+  .ios-animate-3 {
+    animation: iosSlideUp 0.6s var(--ios-spring-timing) 1.4s backwards;
+  }
+
+  .ios-card-icon {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+  }
+
+  .ios-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .ios-card-title {
+    font-size: 14px;
+    font-weight: 590;
+    color: var(--ios-text-primary);
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+
+  .ios-card-subtitle {
+    font-size: 12px;
+    color: var(--ios-text-secondary);
+    font-weight: 400;
+    opacity: 0.8;
+  }
+
+  .ios-floating-techs {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .ios-tech-bubble {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--ios-card-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 0.5px solid var(--ios-separator);
+    border-radius: 16px;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 590;
+    color: var(--ios-text-primary);
+    box-shadow: var(--ios-shadow-medium);
+    animation: iosFloatGentle 4s ease-in-out infinite;
+  }
+
+  .tech-react {
+    top: 20%;
+    right: -10%;
+    animation-delay: 0s;
+  }
+
+  .tech-node {
+    top: 60%;
+    right: -15%;
+    animation-delay: 1s;
+  }
+
+  .tech-ts {
+    top: 40%;
+    left: -15%;
+    animation-delay: 2s;
+  }
+
+  .tech-aws {
+    top: 70%;
+    left: -10%;
+    animation-delay: 3s;
+  }
+
+  .ios-bg-effects {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .ios-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(40px);
+    opacity: 0.6;
+    animation: iosFloatGentle 8s ease-in-out infinite;
+  }
+
+  .ios-orb-1 {
+    width: 200px;
+    height: 200px;
+    background: var(--upcode-blue);
+    top: 10%;
+    right: 20%;
+    animation-delay: 0s;
+  }
+
+  .ios-orb-2 {
+    width: 150px;
+    height: 150px;
+    background: var(--upcode-orange);
+    bottom: 30%;
+    left: 10%;
+    animation-delay: 2s;
+  }
+
+  .ios-orb-3 {
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.1);
+    top: 50%;
+    left: 50%;
+    animation-delay: 4s;
+  }
+
+  .ios-mesh-gradient {
+    position: absolute;
+    inset: 0;
+    background: 
+      radial-gradient(circle at 30% 20%, rgba(0, 122, 255, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 70% 80%, rgba(255, 149, 0, 0.1) 0%, transparent 50%);
+    /* animation: iosPulseGlow 6s ease-in-out infinite; */
   }
   
   .device-screen {
@@ -1278,26 +1856,188 @@
     text-align: center;
   }
   
-  /* === VARIABLES CSS === */
+  /* === VARIABLES CSS iOS SYSTEM === */
   :global(:root) {
-    --upcode-blue: #09203f;
-    --upcode-blue-light: #1a3a5f;
-    --upcode-blue-dark: #051729;
-    --upcode-orange: #f18c19;
-    --upcode-orange-light: #f5a843;
-    --upcode-orange-dark: #d67514;
-    --dark-bg: #000000;
-    --dark-bg-light: #1a1a1a;
-    --dark-bg-section: #111111;
-    --text-primary: #f5f5f7;
-    --text-secondary: #86868b;
-    --light-bg: #f5f5f7;
-    --light-text: #1d1d1f;
-    --text-dark: #1d1d1f;
-    --text-secondary-dark: #6e6e73;
+    /* Colores UpCode con iOS feeling */
+    --upcode-blue: #007AFF;
+    --upcode-blue-light: #5AC8FA;
+    --upcode-blue-dark: #0051D5;
+    --upcode-orange: #FF9500;
+    --upcode-orange-light: #FFCC02;
+    --upcode-orange-dark: #D1700B;
+    
+    /* Backgrounds iOS style */
+    --ios-bg-primary: #000000;
+    --ios-bg-secondary: #1C1C1E;
+    --ios-bg-tertiary: #2C2C2E;
+    --ios-bg-light: #F2F2F7;
+    --ios-bg-light-secondary: #FFFFFF;
+    
+    /* iOS Text Colors */
+    --ios-text-primary: #FFFFFF;
+    --ios-text-secondary: #EBEBF5;
+    --ios-text-tertiary: #EBEBF599;
+    --ios-text-dark-primary: #000000;
+    --ios-text-dark-secondary: #3C3C43;
+    --ios-text-dark-tertiary: #3C3C4399;
+    
+    /* iOS Shadows */
+    --ios-shadow-small: 0 1px 3px rgba(0, 0, 0, 0.12);
+    --ios-shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --ios-shadow-large: 0 8px 32px rgba(0, 0, 0, 0.16);
+    --ios-shadow-xl: 0 12px 48px rgba(0, 0, 0, 0.20);
+    
+    /* iOS Blur */
+    --ios-blur-light: blur(20px);
+    --ios-blur-heavy: blur(40px);
+    
+    /* iOS Radius */
+    --ios-radius-small: 8px;
+    --ios-radius-medium: 12px;
+    --ios-radius-large: 16px;
+    --ios-radius-xl: 24px;
+    
+    /* iOS Spring Timing */
+    --ios-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --ios-ease-in-out: cubic-bezier(0.86, 0, 0.07, 1);
+    --ios-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    /* Legacy support */
+    --dark-bg: var(--ios-bg-primary);
+    --dark-bg-light: var(--ios-bg-secondary);
+    --dark-bg-section: var(--ios-bg-tertiary);
+    --text-primary: var(--ios-text-primary);
+    --text-secondary: var(--ios-text-secondary);
+    --light-bg: var(--ios-bg-light);
+    --light-text: var(--ios-text-dark-primary);
+    --text-dark: var(--ios-text-dark-primary);
+    --text-secondary-dark: var(--ios-text-dark-secondary);
     --border-light: rgba(255, 255, 255, 0.1);
     --glass-bg: rgba(255, 255, 255, 0.05);
-    --shadow-soft: 0 10px 50px rgba(0, 0, 0, 0.2);
+    --shadow-soft: var(--ios-shadow-large);
+  }
+  
+  /* === iOS KEYFRAMES & ANIMATIONS === */
+  @keyframes iosSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px) scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  
+  @keyframes iosSlideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-50px) scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+    }
+  }
+  
+  @keyframes iosSlideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(50px) scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+    }
+  }
+  
+  @keyframes iosBounceIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    70% {
+      transform: scale(0.9);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes iosFloatGentle {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
+  /* @keyframes iosPulseGlow {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(0, 122, 255, 0.4);
+      transform: scale(1);
+    }
+    50% {
+      box-shadow: 0 0 0 20px rgba(0, 122, 255, 0);
+      transform: scale(1.05);
+    }
+  } */
+  
+  @keyframes iosSpringScale {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.02);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+  
+  /* === iOS UTILITY CLASSES === */
+  .ios-card {
+    background: var(--ios-bg-secondary);
+    border-radius: var(--ios-radius-large);
+    backdrop-filter: var(--ios-blur-light);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: var(--ios-shadow-medium);
+    transition: all 0.3s var(--ios-ease-out);
+  }
+  
+  .ios-card:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: var(--ios-shadow-xl);
+  }
+  
+  .ios-button {
+    border-radius: var(--ios-radius-medium);
+    font-weight: 600;
+    transition: all 0.2s var(--ios-ease-out);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .ios-button:hover {
+    transform: translateY(-2px);
+  }
+  
+  .ios-button:active {
+    transform: translateY(0) scale(0.98);
+  }
+  
+  .ios-spring-entrance {
+    animation: iosSlideUp 0.6s var(--ios-bounce);
+  }
+  
+  .ios-float-gentle {
+    animation: iosFloatGentle 3s ease-in-out infinite;
   }
   
   :global(body) {
@@ -2447,31 +3187,70 @@
   }
   
   @media (max-width: 768px) {
+    .navbar {
+      height: 60px;
+      padding: 0 env(safe-area-inset-left) 0 env(safe-area-inset-right);
+    }
+
+    .nav-content {
+      padding: 0 1.5rem;
+    }
+
     .nav-menu {
       position: fixed;
-      top: 44px;
-      left: 0;
-      right: 0;
-      background: rgba(0, 0, 0, 0.95);
-      backdrop-filter: blur(20px);
+      top: 70px;
+      left: 16px;
+      right: 16px;
+      background: var(--ios-glass-bg);
+      backdrop-filter: blur(40px);
+      -webkit-backdrop-filter: blur(40px);
       flex-direction: column;
-      padding: 20px;
-      transform: translateY(-100%);
-      transition: transform 0.3s ease;
+      padding: 24px;
+      border-radius: var(--ios-radius-large);
+      border: 0.5px solid var(--ios-separator);
+      transform: translateY(-20px);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s var(--ios-spring-timing);
+      box-shadow: var(--ios-shadow-xl);
+      gap: 8px;
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
     }
     
     .nav-menu.active {
       transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      animation: iosBounceIn 0.4s var(--ios-bounce);
     }
     
     .nav-menu button {
-      padding: 16px;
-      font-size: 18px;
+      width: 100%;
+      padding: 16px 20px;
+      font-size: 17px;
+      font-weight: 590;
       text-align: left;
+      border-radius: var(--ios-radius-medium);
+      background: var(--ios-card-bg);
+      border: 0.5px solid var(--ios-separator);
+      margin: 0;
+    }
+
+    .nav-menu button:hover {
+      background: var(--ios-hover-bg);
+      transform: none;
+    }
+
+    .nav-menu button:active {
+      background: var(--ios-active-bg);
+      transform: scale(0.98);
     }
     
     .menu-toggle {
       display: flex;
+      align-items: center;
+      justify-content: center;
     }
     
     .container {
